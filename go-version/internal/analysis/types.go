@@ -10,6 +10,7 @@ const (
 	PackageManagerNPM  PackageManager = "npm"
 	PackageManagerPNPM PackageManager = "pnpm"
 	PackageManagerYarn PackageManager = "yarn"
+	PackageManagerBun  PackageManager = "bun"
 )
 
 // ProjectType is the kind of React project (build tooling) detected.
