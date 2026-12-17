@@ -65,7 +65,7 @@ type Warning struct {
 	File    string `json:"file,omitempty"`
 }
 
-// Result is the output of `portsmith analyze`.
+// Result is the output of `seamport analyze`.
 type Result struct {
 	Project   ProjectSummary `json:"project"`
 	Routes    []Route        `json:"routes"`

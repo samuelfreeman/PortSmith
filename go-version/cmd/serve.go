@@ -17,7 +17,7 @@ var serveCmd = &cobra.Command{
 still a stub and prints a placeholder line.
 
 Example:
-  portsmith serve ./my-app`,
+  seamport serve ./my-app`,
 	Run: func(cmd *cobra.Command, args []string) {
 		fmt.Println("serve called")
 	},

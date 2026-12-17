@@ -17,7 +17,7 @@ var analyzeCmd = &cobra.Command{
 and dependency versions it detects.
 
 Example:
-  portsmith analyze ./my-app`,
+  seamport analyze ./my-app`,
 	Run: func(cmd *cobra.Command, args []string) {
 		fmt.Println("analyze called")
 	},
