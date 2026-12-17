@@ -1,4 +1,4 @@
-module portsmith
+module github.com/samuelfreeman/SeamPort
 
 go 1.25.6
 
