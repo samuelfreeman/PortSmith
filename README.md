@@ -1,6 +1,6 @@
 # SeamPort
 <p align="center">
-  <img src="SeamPort_Logo.png" alt="SeamPort Logo" width="500"/>
+  <img src="SeamPort_logo.png" alt="SeamPort Logo" width="500"/>
 </p>
 
 
