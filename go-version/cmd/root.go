@@ -10,19 +10,19 @@ import (
 )
 
 // version is overridden at build time with
-// -X portsmith/cmd.version=$(git describe --tags --always)
+// -X seamport/cmd.version=$(git describe --tags --always)
 var version = "dev"
 
 // rootCmd represents the base command when called without any subcommands
 var rootCmd = &cobra.Command{
-	Use:   "portsmith",
+	Use:   "seamport",
 	Short: "Port a codebase between frameworks with minimal friction",
-	Long: `portsmith reads a project and generates the files needed to move it
+	Long: `seamport reads a project and generates the files needed to move it
 between frameworks and module layouts.
 
 Example:
-  portsmith detect ./my-app
-  portsmith analyze ./my-app`,
+  seamport detect ./my-app
+  seamport analyze ./my-app`,
 	Version: version,
 }
 

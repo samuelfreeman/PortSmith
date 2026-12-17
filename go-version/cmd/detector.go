@@ -40,7 +40,7 @@ Rejects Create React App (CRA) projects and returns detailed information
 about the Vite setup and React version.
 
 Example:
-  portsmith detect --project-path ./my-app`,
+  seamport detect --project-path ./my-app`,
 	Run: func(cmd *cobra.Command, args []string) {
 		projectPath, _ := cmd.Flags().GetString("project-path")
 		jsonOutput, _ := cmd.Flags().GetBool("json")
