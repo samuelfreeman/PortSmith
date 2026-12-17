@@ -23,6 +23,13 @@ Example:
 	},
 }
 
+type NewFlag struct {
+	Name      string // name as it appears on command line
+	Shorthand string // one-letter abbreviated flag
+	Usage     string // help message
+	Value     string
+}
+
 func init() {
 	rootCmd.AddCommand(analyzeCmd)
 }
