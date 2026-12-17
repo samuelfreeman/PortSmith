@@ -13,9 +13,12 @@ import (
 // analyzeCmd represents the analyze command
 var analyzeCmd = &cobra.Command{
 	Use:   "analyze",
-	Short: "Analyzes your project ",
-	Long: `Scans your project for patterns , dependecies , keywords and link them 
-	       to the suggested framework`,
+	Short: "Analyze a project and report its stack",
+	Long: `Reads the project manifest and reports the framework, package manager
+and dependency versions it detects.
+
+Example:
+  portsmith analyze ./my-app`,
 	Run: func(cmd *cobra.Command, args []string) {
 		fmt.Println("analyze called")
 	},
@@ -30,18 +33,4 @@ type NewFlag struct {
 
 func init() {
 	rootCmd.AddCommand(analyzeCmd)
-
-	// Here you will define your flags and configuration settings.
-
-	// Cobra supports Persistent Flags which will work for this command
-	// and all subcommands, e.g.:
-	// analyzeCmd.PersistentFlags().String("foo", "", "A help for foo")
-
-	// Cobra supports local flags which will only run when this command
-	// is called directly, e.g.:
-	// analyzeCmd.Flags().BoolP("toggle", "t", false, "Help message for toggle")
-
-	help := &pflag.Flag{Name: "Help", Shorthand: "h", Usage: " -h : Explains what the analyse command does"}
-
-	analyzeCmd.Flags().AddFlag(help)
 }

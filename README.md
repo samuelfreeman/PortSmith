@@ -1,16 +1,16 @@
-# PortSmith
+# SeamPort
 <p align="center">
-  <img src="PortSmith_Logo.png" alt="PortSmith Logo" width="500"/>
+  <img src="SeamPort_Logo.png" alt="SeamPort Logo" width="500"/>
 </p>
 
 
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/samuelfreeman/PortSmith/actions)
+[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/samuelfreeman/SeamPort/actions)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/samuelfreeman/PortSmith/releases)
-[![Contributors](https://img.shields.io/github/contributors/samuelfreeman/PortSmith)](https://github.com/samuelfreeman/PortSmith/graphs/contributors)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/samuelfreeman/SeamPort/releases)
+[![Contributors](https://img.shields.io/github/contributors/samuelfreeman/SeamPort)](https://github.com/samuelfreeman/SeamPort/graphs/contributors)
 
-PortSmith is an open-source developer tool designed to simplify the process of migrating large codebases between different frameworks. Whether you're moving from React to Angular, Express to NestJS, or any other framework transition, PortSmith automates the heavy lifting while preserving code quality and maintainability. It exists to eliminate the pain points of manual migrations, allowing developers to focus on innovation rather than repetitive refactoring tasks.
+SeamPort is an open-source developer tool designed to simplify the process of migrating large codebases between different frameworks. Whether you're moving from React to Angular, Express to NestJS, or any other framework transition, SeamPort automates the heavy lifting while preserving code quality and maintainability. It exists to eliminate the pain points of manual migrations, allowing developers to focus on innovation rather than repetitive refactoring tasks.
 
 ## The Problem
 
@@ -21,7 +21,7 @@ Migrating large codebases between frameworks is notoriously complex and error-pr
 - Adapting to framework-specific architectural patterns
 - Ensuring scalability and performance in production environments
 
-PortSmith addresses these gaps by providing a comprehensive migration toolkit that understands framework nuances and maintains code integrity throughout the process.
+SeamPort addresses these gaps by providing a comprehensive migration toolkit that understands framework nuances and maintains code integrity throughout the process.
 
 ## Features
 
@@ -42,16 +42,16 @@ PortSmith addresses these gaps by providing a comprehensive migration toolkit th
 
 ### Installation
 
-Install PortSmith globally via npm:
+Install SeamPort globally via npm:
 
 ```bash
-npm install -g portsmith
+npm install -g SeamPort
 ```
 
 Or using yarn:
 
 ```bash
-yarn global add portsmith
+yarn global add SeamPort
 ```
 
 ### Quick Setup
@@ -59,7 +59,7 @@ yarn global add portsmith
 Initialize a new migration project:
 
 ```bash
-portsmith init my-migration
+SeamPort init my-migration
 cd my-migration
 ```
 
@@ -72,12 +72,12 @@ This creates a configuration file and sets up the basic project structure.
 To migrate a React application to Angular:
 
 ```bash
-portsmith migrate --source react --target angular --input ./src --output ./migrated
+SeamPort migrate --source react --target angular --input ./src --output ./migrated
 ```
 
 ### Advanced Configuration
 
-Create a `portsmith.config.js` file for custom migration rules:
+Create a `SeamPort.config.js` file for custom migration rules:
 
 ```javascript
 module.exports = {
@@ -96,7 +96,7 @@ module.exports = {
 Run the migration with custom configuration:
 
 ```bash
-portsmith migrate --config portsmith.config.js
+SeamPort migrate --config SeamPort.config.js
 ```
 
 ### Migration Analysis
@@ -104,7 +104,7 @@ portsmith migrate --config portsmith.config.js
 Generate a detailed migration report before applying changes:
 
 ```bash
-portsmith analyze --input ./src --source react --target angular
+SeamPort analyze --input ./src --source react --target angular
 ```
 
 This produces a JSON report highlighting potential issues and migration confidence levels.
@@ -115,7 +115,7 @@ This produces a JSON report highlighting potential issues and migration confiden
 
 ![Migration Demo](demo.gif)
 
-_Figure 1: PortSmith transforming a React component to Angular with real-time preview_
+_Figure 1: SeamPort transforming a React component to Angular with real-time preview_
 
 ### Before and After Comparison
 
@@ -128,7 +128,7 @@ _Figure 1: PortSmith transforming a React component to Angular with real-time pr
 
 ## Project Philosophy & Motivation
 
-PortSmith was born from the frustration of manual framework migrations that often took weeks and introduced countless bugs. As open-source maintainers ourselves, we experienced firsthand the challenges of keeping legacy codebases modern while maintaining production stability.
+SeamPort was born from the frustration of manual framework migrations that often took weeks and introduced countless bugs. As open-source maintainers ourselves, we experienced firsthand the challenges of keeping legacy codebases modern while maintaining production stability.
 
 Our philosophy centers on three core principles:
 
@@ -145,7 +145,7 @@ We welcome contributions from the community! Here's how you can get involved:
 ### Development Setup
 
 1. Fork the repository
-2. Clone your fork: `git clone https://github.com/your-username/PortSmith.git`
+2. Clone your fork: `git clone https://github.com/your-username/SeamPort.git`
 3. Install dependencies: `npm install`
 4. Create a feature branch: `git checkout -b feature/your-feature-name`
 
@@ -199,9 +199,9 @@ We are committed to providing a welcoming and inclusive environment. Please read
 
 ## Community & Support
 
-- **Documentation**: Comprehensive guides available at [docs.portsmith.dev](https://docs.portsmith.dev)
-- **Discussions**: Join community discussions on [GitHub Discussions](https://github.com/samuelfreeman/PortSmith/discussions)
-- **Discord**: Real-time chat and support on our [Discord server](https://discord.gg/portsmith)
-- **Twitter**: Follow [@PortSmithDev](https://twitter.com/PortSmithDev) for updates
+- **Documentation**: Comprehensive guides available at [docs.SeamPort.dev](https://docs.SeamPort.dev)
+- **Discussions**: Join community discussions on [GitHub Discussions](https://github.com/samuelfreeman/SeamPort/discussions)
+- **Discord**: Real-time chat and support on our [Discord server](https://discord.gg/SeamPort)
+- **Twitter**: Follow [@SeamPortDev](https://twitter.com/SeamPortDev) for updates
 
-For commercial support or custom migration services, contact [support@portsmith.dev](mailto:support@portsmith.dev).
+For commercial support or custom migration services, contact [support@SeamPort.dev](mailto:support@SeamPort.dev).
